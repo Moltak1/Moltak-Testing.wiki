@@ -41,3 +41,24 @@ GUI handles input for deleting save files using [`SaveManager.del_data()`](SaveM
 
 
 ***
+
+### Play
+Updates Save slot information first loading save data by [SaveManager.load_data()](SaveManager#load_data)  
+Checks
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
