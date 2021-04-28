@@ -1,6 +1,6 @@
 ## All about the GUI node
 
-* aeou[test](test)
+* aeou[test](#test)
 * aoeu
 * oaue
 ### test
