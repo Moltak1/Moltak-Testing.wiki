@@ -20,7 +20,7 @@ Starts the main menu music and runs [`SaveManager.load_prefs()`](SaveManager#loa
 
 **Gameplay**
 
-Defaults current level to "Level0" then checks if [`Globals.game_data`](Globals#game_data) has an entry for the level and updates current level if found  
+Defaults current level to "Level0" then checks if [`Globals.game_data`](Globals#game_data) has an entry for `plr_lvl` and updates current level if found  
 Waits for 0.1 seconds | _Wait needed for [Gameplay](Gameplay) to be ready_  
 Runs [`Gameplay.portal()`](Gameplay#portal) using the return value of [`Globals.process_lvl()`](Globals#process_lvl) using `curr_lvl` | _current level_   
 Stores a reference to the player and samantha nodes inside [Gameplay](Gameplay) |  _No use found_
