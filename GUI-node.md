@@ -1,7 +1,7 @@
 ## All about the GUI node
 
 * [Ready](#ready)
-* [Play](#play_pressed)
+* [Play pressed](#play_pressed)
 * [Slot pressed](#slot_pressed)
 
 
@@ -42,23 +42,20 @@ GUI handles input for deleting save files using [`SaveManager.del_data()`](SaveM
 
 ***
 
-### Play
+### Play_pressed
 Updates Save slot information first loading save data by [SaveManager.load_data()](SaveManager#load_data)  
-Checks
+Checks for valid name and if found updates Slot label to the name and level name
 
+***
 
+### Slot_pressed
+When a save slot is pressed it set's [`Globals.cur_save`](Globals#cur_save) to the slot number  
+and runs the helper function of `_on_CharName_text_entered()` using the name found in [`Globals.game_data`](Globals#game_data) if a save is loaded or asks the user to input a name.
 
+**On char name entered**
 
+This helper function changes the scene to [Gameplay](Gameplay) if is run from the MainMenu does nothing otherwise | _this should never run outside of Main Menu_
 
+***
 
-
-
-
-
-
-
-
-
-
-
-
+### TODO remaining GUI
